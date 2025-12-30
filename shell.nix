@@ -1,18 +1,13 @@
 with (import <nixpkgs> {});
-#copied from evosoft
+#copied from evosoft with modifications
   mkShell {
     buildInputs = [
       perf
-      protobuf
-      zenoh
       clang
       rustPlatform.bindgenHook
       rerun
-      opencv4
       pkg-config
-
-      #needed for a temp package
-      libx11
-      wayland
+      cargo
+      rustc
     ];
   }
