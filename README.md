@@ -1,4 +1,7 @@
 # Nokhwa Rerun Test
+## Final result
+Setting profile.dev.opt-level = 1 in Cargo.toml fixed the issue. Looks like something to do with image processing needs a higher opt-level than what the cargo debug profile gives by default.
+
 ## Explanation and my results
 This is a simple test repo showing a potential latency issue inside of rerun. Still to be determined if this is an issue with Rerun itself or a problem with my setup.
 
